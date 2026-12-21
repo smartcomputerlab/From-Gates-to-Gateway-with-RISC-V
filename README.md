@@ -16,4 +16,4 @@ An introduction sets out the learning outcomes, the prerequisites, the tools and
 
 Who it is for
 The book suits a one- or two-semester laboratory course at bachelor or master level, and readers who want to learn on their own. You should know the basics of digital design, a little Scala and enough Python to read a short program; the RISC-V instruction set, Chisel, MicroPython and the FPGA tools are introduced as they are needed.
-<img src="images/riscv_gateway.png" width="600">
+<img src="images/From.Gates.to.Gateway.png" width="600">
